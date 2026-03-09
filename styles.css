@@ -1,0 +1,135 @@
+* {
+    margin: 0; /*  */
+    padding: 0; /*  */
+    box-sizing: border-box; /*  */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, rgb(182, 79, 49), rgb(0, 108, 224)); /* muda a cor de funda da tela */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.foto-container {
+    width: 170px; /* largura da área da foto */
+    height: 170px; /* altura da área da foto (igual à largura para ficar quadrado) */
+    margin-top: 40px;  /* puxa pra cima ou pra baixo, depende */
+
+}
+
+.foto-container img {
+    width: 100%; /* faz ficar redonda */
+    height: 100%; /* o mesmo da "width */
+    border-radius: 80%; /* borda */
+    /* border: 5px solid rgb(29, 4, 129); /* borda ao redor da imagem */
+    border: 5px solid rgb(152, 202, 255);
+    object-fit: cover; /* ajusta a imagem para preencher o espaço sem deformar */
+}
+
+.cartao-perfil {
+    background-color: white;
+    width: 450px;
+    border-radius: 16px; /* 9. Bordas mais arredondadas e amigáveis */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* 7. Sombra muito suave = Luxo */
+    transition: transform 0.4s ease, box-shadow 0.4s ease; /* 8. Animação de entrada */
+
+    margin: 40px auto; /* centraliza o cartão */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centraliza os elementos dentro */
+}
+
+.nome{
+    margin-top: 40px; /* margem parte de cima */
+    color:rgb(0, 108, 224);
+    font-size: 2.2rem; /* tamanho da fonte */
+    margin-bottom: 5px;
+}
+
+.profissao {
+    margin-bottom: 40px; /* margem de baixo */
+    color:rgb(2, 2, 73);
+    font-size: 1.7rem;
+}
+
+.caixa-sobre-mim {
+    overflow: auto; /* barrinha de rolagem */
+    width: 350px;
+    height: 130px; /* tamanho do texto (espaço) */ 
+    background-color: rgb(238, 238, 238);
+    border-radius: 10px;
+
+    color:rgb(3, 3, 53); /* cor do texto */
+    font-size: 1.1rem; /* tamanho da fonte */
+    text-align: center;
+    padding: 20px;
+    
+    margin-bottom: 40px;
+    /* padding-right: 15px; */
+}
+
+.caixa-sobre-mim::-webkit-scrollbar {
+    width: 5px;
+}
+
+.caixa-sobre-mim::-webkit-scrollbar-thumb {
+    background-color: #b5b5b5;
+    border-radius: 10px;
+}
+
+.tags {
+    display: flex; /* onde o texto fica */
+    justify-content: center; /* centraliza na altura que está */
+    gap: 20px; /* espaço igual entre eles */
+    margin-bottom: 40px; /* margem de baixo */
+    flex-wrap: wrap;
+    /* Se não couber, joga pra linha de baixo! */
+}
+
+.tags span{
+    background-color: rgb(152, 202, 255); /* cor de fundo */
+    border: none;
+    /* border: 2px solid rgb(0, 108, 224); */
+    border-radius: 40px; 
+    color:rgb(0, 108, 224); /* cor letras */
+
+    width: 90px; /* largura */
+    height: 30px; /* altura */
+
+    font-size: 1rem; /* tamanho da fonte */
+    display: flex; /* ativa o flexbox */
+    justify-content: center; /* centraliza horizontalemente */
+    align-items: center; /* centraliza verticalmente */
+}
+
+.botao-contato {
+    background-color: rgb(0, 108, 224); /* cor do botão */
+    border-radius: 15px; /*arredondamento da borda*/
+    border-color: rgb(0, 108, 224);
+    color: rgb(152, 202, 255); /* cor da fonte */
+    
+    /* background-color: rgb(143, 191, 214);  /* claro */
+
+    width: 300px; /* largura do botão */
+    height: 60px; /* altura do botão */
+    /*border-radius: 15%; /*arredondamento da borda de acordo com o tamnho, muda o formato*/
+    
+    font-size: 1.5rem; /* tamanho da fonte */
+    display: flex; /* onde o texto fica */
+    justify-content: center; /* centraliza na altura que está */
+    align-items: center; /* centraliza no meio mesmo */
+    margin-bottom: 40px;
+
+    cursor: pointer; /* literalmente isso, o cursor */
+    transition: 0.3s;
+}
+
+.botao-contato:hover {
+    background-color: rgb(182, 79, 49); /* cor do botão */
+    border-color: rgb(182, 79, 49);
+    color:rgb(255, 113, 70); /* cor da fonte */
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Prático: Cartão de Perfil</title>
+
+    <!-- Conectando nosso CSS do exercício -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- 
+      DESAFIO: Tente recriar o visual deste cartão!
+      A estrutura HTML já está montada, sua missão é dar vida usando o CSS.
+      Use o que aprendemos em aula.md! 
+    -->
+
+    <div class="cartao-perfil">
+
+        <!-- Foto arredondada -->
+        <div class="foto-container">
+            <!-- Dica para o professor: Eles usarão "border-radius: 50%" na imagem -->
+            <img src="Ody.png" alt="Foto de Perfil" class="foto">
+        </div>
+
+        <h2 class="nome">Odysseus</h2>
+
+        <p class="profissao">Rei de Ítaca</p>
+
+        <!-- Essa caixa testará o overflow (muito texto num espaço pequeno) -->
+        <div class="caixa-sobre-mim">
+            <p>
+                Rei de Ítaca e guerreiro da Guerra de Troia, sobrevivente de guerras, monstros e da ira dos deuses. Após a queda de Troia, minha verdadeira batalha começou no mar, enfrentando tempestades, criaturas e a vontade dos próprios deuses. Ainda assim, sigo navegando com um único objetivo: encontrar o caminho de volta para casa, para Penélope e meu filho Telêmaco.
+            </p>
+        </div>
+
+        <!-- Flexbox para colocar as tags lado a lado -->
+        <div class="tags">
+            <span class="tag">Monstro</span>
+            <span class="tag">Esposo</span>
+            <span class="tag">Pai</span>
+            <span class="tag">Capitão</span>
+        </div>
+
+        <button class="botao-contato">Voltar para Ítaca</button>
+
+    </div>
+
+</body>
+
+</html>
